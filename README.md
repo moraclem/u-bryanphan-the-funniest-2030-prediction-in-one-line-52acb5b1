@@ -1,12 +1,14 @@
 # The Cafe Robot Remembers
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![make.fun · u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![rank](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/moraclem/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/rank.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![reward](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/moraclem/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/reward.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
 
 Bounty: https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1
 
-A tiny program for the make.fun bounty "The Funniest 2030 Prediction
-in One Line". Running `main.py` writes a single wholesome one-line
-prediction about ordinary life in 2030 to `/output/entry.txt`.
+A small, dependency-free program for the make.fun bounty "The
+Funniest 2030 Prediction in One Line". Running `main.py` writes one
+wholesome, everyday-life prediction for 2030 to `/output/entry.txt`.
 
 The joke imagines a cafe robot with a perfect memory for its regulars:
 your usual order, your recent heartbreak, and exactly how many
